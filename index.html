@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Практикум: D1 + litellm-gateway</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menu-btn" class="icon-btn" aria-label="Меню">☰</button>
+    <div class="brand">
+      <span class="brand-mark">D1</span>
+      <span class="brand-text">Практикум: D1 + litellm-gateway</span>
+    </div>
+    <div class="progress-wrap" title="Пройденные шаги">
+      <div class="progress-bar"><span id="progress-fill"></span></div>
+      <span id="progress-label">0%</span>
+    </div>
+    <button id="theme-btn" class="icon-btn" aria-label="Сменить тему">🌙</button>
+  </header>
+
+  <div class="layout">
+    <nav id="sidebar" aria-label="Модули">
+      <div class="sidebar-title">Модули</div>
+      <ul id="module-nav"></ul>
+      <button id="reset-btn" class="ghost-btn">Сбросить прогресс</button>
+    </nav>
+    <main id="content" tabindex="-1"></main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
